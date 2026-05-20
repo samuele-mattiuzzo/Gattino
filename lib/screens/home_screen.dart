@@ -60,11 +60,11 @@ class _HomeScreenState extends State<HomeScreen> {
                       onTap: playSound,
 
                       child: Container(
-                        width: 220,
-                        height: 220,
+                        width: 110,
+                        height: 110,
 
                         decoration: BoxDecoration(
-                          borderRadius: BorderRadius.circular(42),
+                          borderRadius: BorderRadius.circular(18),
 
                           gradient: const LinearGradient(
                             begin: Alignment.topLeft,

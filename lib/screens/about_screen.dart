@@ -34,11 +34,11 @@ class AboutScreen extends StatelessWidget {
                   const SizedBox(height: 36),
 
                   Container(
-                    width: 220,
-                    height: 220,
+                    width: 110,
+                    height: 110,
 
                     decoration: BoxDecoration(
-                      borderRadius: BorderRadius.circular(42),
+                      borderRadius: BorderRadius.circular(18),
 
                       gradient: const LinearGradient(
                         begin: Alignment.topLeft,
@@ -100,6 +100,17 @@ class AboutScreen extends StatelessWidget {
 
                   const Text(
                     'Samuele Mattiuzzo',
+                    textAlign: TextAlign.center,
+                    style: TextStyle(
+                      fontSize: 16,
+                      color: Color(0xFF4FA7B3),
+                    ),
+                  ),
+
+                  const SizedBox(height: 8),
+
+                  const Text(
+                    '< samumatt@gmail.com >',
                     textAlign: TextAlign.center,
                     style: TextStyle(
                       fontSize: 16,

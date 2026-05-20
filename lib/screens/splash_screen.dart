@@ -28,7 +28,7 @@ class _SplashScreenState extends State<SplashScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFFD7F3F4),
+      backgroundColor: const Color.fromARGB(255, 16, 124, 128),
 
       body: Center(
         child: Column(
